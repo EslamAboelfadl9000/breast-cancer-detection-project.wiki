@@ -1,0 +1,397 @@
+= Meeting Summaries & Transcripts
+This page contains a running log of our weekly team meetings. The most recent meeting is always at the top.
+
+= June 26 - 02:
+Transcript: https://otter.ai/u/ccN7U1aR-ts7DHPu5QdkjAPpyAI?view=summary
+== Overview
+The team discussed the use of GitHub and Notion for project documentation, with Rohan preferring a centralized GitHub repository to avoid using multiple tools. Islam highlighted Notion's block limitations when collaborating, while Rohan suggested uploading weekly PDFs to GitHub. Arpad emphasized the importance of team collaboration and practical experience. Islam outlined tasks for the next week, including setting up DVC, Google Run, and Weights & Biases, and organizing the GitHub project structure. The team agreed to focus on data exploration, visualization, and potential restructuring before moving to model development.
+
+== Action Items
+[ ] Explore data versioning using DVC
+[ ] Investigate GitHub's contribution tools
+[ ] Visualize and analyze the dataset to gain insights
+[ ] Set up the project structure on GitHub, including folders for raw data, processed data, notebooks, and results
+== Outline
+=== Discussion on GitHub and Notion for Project Documentation
+* Rohan questions the purpose of using different branches in Jupyter Notebooks for a modular program.
+* Arpad Dusa explains the use of multiple branches for tracking contributions, similar to how it is done in Berlin.
+* Islam Zidan brings up the issue of overusing Notion and suggests using Slack or maintaining a document on GitHub.
+* Rohan proposes keeping all documents in one place, preferably GitHub, to avoid using multiple tools.
+* Islam Zidan explains the limitations of Notion when collaborating with others, mentioning the block limit.
+=== Exploring Alternatives to Notion and GitHub
+* Rohan suggests using GitHub to maintain documents and PDFs for project updates.
+* Islam Zidan mentions the ease of using Notion for copying and pasting different formats without coding the structure.
+* Rohan highlights the potential problem with Notion's block limit when collaborating with others.
+* Islam Zidan discusses the possibility of using Jupyter Notebooks for documentation and collaboration.
+* Rohan and Islam Zidan agree on the need for a simple and centralized documentation system.
+=== Project Benefits and Learning Outcomes
+* Arpad Dusa asks about the most valuable experiences and learning outcomes from the project.
+* Rohan expresses interest in scientific comparisons and evaluations, particularly in understanding model performance.
+* Islam Zidan mentions gaining experience in building models, handling real data, and learning to work in a team.
+* Arpad Dusa emphasizes the importance of practical experience and team collaboration in the project.
+* Rohan and Islam Zidan agree on the benefits of learning about data handling, debugging, and collaboration dynamics.
+=== Preparation for Next Week's Tasks
+* Islam Zidan requests a list of tasks to prepare for the next week.
+* Arpad Dusa mentions looking into data versioning using DVC and exploring GitHub's contribution tools.
+* Rohan suggests basic data science analysis, including data balance and visualization.
+* Islam Zidan plans to set up DVC, Google Run, and Weights & Biases, and document these steps for others.
+* Islam Zidan will also pull statistics and understand the data sets, and organize the GitHub project structure.
+=== Final Remarks and Meeting Conclusion
+* Islam Zidan shares the current structure of the GitHub project, including folders for data, documents, Jupyter notebooks, and results.
+* Rohan and Islam Zidan agree on the importance of documenting data and results on GitHub.
+* Arpad Dusa thanks everyone for the meeting and wishes them a nice evening.
+* The team agrees to reconvene next week to discuss further progress and tasks.
+
+= June 26 - 01: 
+Transcript: https://otter.ai/u/XRO7nKLahF2jkOh9KHXEtugfSd8?view=summary
+
+== Overview: 
+The team discussed data preprocessing challenges, focusing on cleaning and structuring mammography images and masks for a segmentation model. Rohan highlighted issues with broken image paths in CSV files and sought guidance on labeling. Arpad suggested using PyTorch tensors for data structuring. Islam emphasized the importance of data balance for accurate training. Rohan mentioned a dataset of 1,500 patients with multiple images per patient, labeled as malignant, benign, or benign without callback. The team agreed to use GitHub for collaboration, DVC for data version control, and Weights & Biases for tracking model changes and metrics.
+
+== Action Items
+[ ] Set up a GitHub repository and add Arpad, Rohan, and Islam as contributors.
+[ ] Explore the dataset and perform initial data analysis, such as checking for data balance, presence of patient demographics, etc.
+[ ] Implement the data preprocessing and structuring steps to prepare the dataset for model training.
+[ ] Investigate the use of DVC and Weights & Biases for data versioning and experiment tracking, and set up the necessary infrastructure.
+[ ] Provide feedback and guidance on the data analysis and model development process.
+== Outline
+=== Data Preprocessing Challenges
+* Rohan discusses his struggles with data preprocessing, specifically dealing with broken image paths in CSV files.
+* Rohan seeks clarification on how to structure the data for segmentation, including whether to include additional labels like "cancer" or "plain" images.
+* Arpad suggests using PyTorch tensors to reshape the data and stack the input pictures and corresponding masks.
+* Rohan mentions he will sync the data sets by the evening and is unsure about assigning labels for segmentations.
+=== Data Structure and Labeling
+* Rohan explains the need to pair up the data in a usable format, including images, masks, and labels.
+* Rohan describes the data set, which includes around 1500 patients with multiple images per patient, labeled as malignant, benign, or benign without callback.
+* Islam Zidan questions the balance of the data set, suggesting that a balanced split (e.g., 50% cancer and 50% non-cancer) would be ideal for training.
+* Rohan agrees on the importance of data balance and mentions encoding labels for easier model training.
+=== Exploratory Data Analysis
+* Arpad asks if any exploratory data analysis has been done, and Rohan confirms he is currently exploring the data set.
+* Arpad suggests setting up a GitHub repository and uploading notebooks for better collaboration and data sharing.
+* Islam Zidan mentions setting up a GitHub repository and plans to share it via WhatsApp for access.
+* Arpad emphasizes the importance of analyzing the data set, including checking for balance, patient demographics, and other statistics.
+=== GitHub and Collaboration Tools
+* Islam Zidan introduces two tools: DVC for data version control and Weights & Biases for tracking model changes and metrics.
+* Islam plans to set up DVC and Weights & Biases, and document the process in a Notion page for easy follow-up.
+* Arpad discusses the importance of experiment tracking in machine learning operations (MLOps) and mentions using tools like MLFlow.
+* Rohan and Islam express limited experience with GitHub and collaborative coding, but are open to learning and using the tools.
+=== Pull Requests and Code Review
+* Arpad explains the concept of pull requests in GitHub, where collaborators merge their code into the main branch after review.
+* Islam Zidan seeks clarification on the process of pull requests and their role in the collaborative workflow.
+* Arpad describes the workflow, including commenting, tagging, and reviewing code before merging it into the main branch.
+* The team discusses the importance of organized code review and collaboration to ensure the quality and functionality of the project.
+
+= June 19 - 03:
+Transcript: https://otter.ai/u/AlM4ceUC3KNW3Auu6uELnTEggQg?view=summary
+
+== Overview
+
+The team discussed project timelines, emphasizing the importance of setting deadlines. They proposed dividing the project into four phases: study (June), experimental (July), contribution (August), and product delivery (September). Key dates include exams in August and September, and Krisa's thesis submission in September. They agreed to start the contribution phase in mid-July, focusing on finalizing experiments and contributions by mid-August. The team also discussed the need for additional slides to detail their progress and current work, including data sets, imaging techniques, and theoretical background. They plan to continue working on slides and finalize details before the presentation.
+
+== Action Items
+[ ] Continue working on the slides and update the group chat with any new content.
+[ ] Have a follow-up discussion the next day to review the slides and finalize the presentation.
+== Outline
+=== Setting Project Timeline and Phases
+* Islam Zidan suggests setting a final date for the project, emphasizing the importance of estimating costs and timelines.
+* Verena proposes using the first of July as a tentative end date, while Rohan suggests being dynamic with dates.
+* Krisa outlines a four-phase timeline: study phase (June), experimental phase (July), contribution phase (August), and product delivery (September).
+* Islam Zidan and Krisa discuss the impact of exams and thesis deadlines on the project timeline, agreeing to load work closer to exam periods.
+=== Coordinating Team Availability and Exam Schedules
+* Islam Zidan inquires about team members' exam schedules, noting his own exams in July and August.
+* Rohan mentions having exams in August and September, with some preparation time required.
+* Krisa discusses her thesis submission deadline in September, indicating a need for more time away from the project.
+* The team agrees to adjust workloads to accommodate exams and thesis work, with a focus on finalizing contributions by mid-August.
+=== Planning Workload and Milestones
+* Islam Zidan suggests starting the contribution phase in mid-July, with a focus on fine-tuning by late August and early September.
+* Krisa agrees, emphasizing the need to finish the experimental phase by mid-July.
+* The team discusses the importance of having a clear timeline for wrapping up experiments and contributions.
+* Islam Zidan proposes reducing the team size to two people if necessary, ensuring manageable workloads.
+=== Discussing Presentation and Meeting Logistics
+* Islam Zidan and the team discuss the need for more slides to cover their progress and current work.
+* Verena and Krisa express flexibility regarding meeting times, suggesting continuation the next day if needed.
+* Rohan proposes using a shared OneDrive version for collaborative work on slides.
+* The team agrees to continue working on slides and discuss challenges in the evening, with a potential follow-up meeting the next day.
+=== Finalizing Slide Content and Presentation Strategy
+* Verena, Rohan, and Krisa work on refining the progress and current work slide, focusing on concise bullet points.
+* They discuss the importance of identifying data sets, modality, and theoretical background.
+* Rohan suggests avoiding redundant verbs in bullet points to keep the slide concise.
+* The team agrees to list segmentation techniques and actual code implementation, with a focus on specific models and data sets.
+=== Addressing Computational Resources and Data Sources
+* Rohan mentions using his workstation with a powerful graphics card for computational resources.
+* Krisa suggests listing different data sources and the identified data set, emphasizing the importance of transparency.
+* The team discusses the need to avoid hard questions during presentations, with Rohan offering to handle any technical details.
+* Verena and Rohan agree to keep the slide simple and avoid overcomplicating it with unnecessary details.
+
+= June 19 - 02:
+Transcript: https://otter.ai/u/r8iR60_XoJLaUQd5GifU16kof7s?view=summary
+
+== Overview: 
+The team discussed the structure and goals for their breast cancer detection project. They decided to classify breast cancer in mammography images and proposed dividing the project into phases: initial research, model exploration, experimental phase, and product delivery. They emphasized the importance of understanding existing models, comparing results, and possibly extending or building new models. Specific tasks include segmenting data, implementing YOLO for quick segmentation, and using the decoder part of the U-net for detailed segmentation. The final phase will involve packaging the results into a presentation. Arpad Dusa advised them to keep him updated and offered further assistance if needed.
+
+== Action Items
+[ ] Decide on the dataset to use for the project.
+[ ] Implement and understand existing models for breast cancer detection.
+[ ] Explore ways to improve or extend the existing models, either by combining them or building something from scratch.
+[ ] Prepare the final presentation and deliverable for the project.
+== Outline
+=== Screen Sharing and Document Access Issues
+* Unknown Speaker welcomes everyone back and apologizes for the interruption.
+* Rohan mentions sharing the presentation again due to screen sharing issues.
+* Speaker 2 and Krisa confirm they cannot see the shared screen.
+* Unknown Speaker attempts to resolve the screen sharing issue while others discuss the Google Docs form.
+* Project Title and Initial Discussion
+* Speaker 1 mentions the project title "Breast Cancer Detection" and the group number.
+* Speaker 3 outlines the overall goal of classifying breast cancer in mammography image data.
+=== Discussion on the need to divide the project into segments and the importance of a summary program.
+* Speaker 3 suggests inserting mammographic data into the slides to emphasize the project's goal.
+===  Segmentation and Data Set Discussion
+* Speaker 3 proposes using mammographic data and segmented images to illustrate the project.
+* Rohan suggests adding a placeholder for the mammography image in the slide deck.
+* Speaker 1 emphasizes the need to discuss each point before filling out the slides.
+* Speaker 3 and Speaker 1 discuss the importance of segmentation and the different models available.
+=== Phases and Goals of the Project
+* Speaker 1 proposes dividing the project into phases: initial research, exploration, experimental, and product delivery.
+* Krisa clarifies that the focus will be on improving existing models and adding features.
+* Speaker 1 explains the idea of vertical and horizontal development, focusing on understanding and improving models.
+* Discussion on the flexibility of the project phases and the potential for building models from scratch.
+=== Finalizing Project Phases and Goals
+* Speaker 1 and Speaker 3 discuss the specific goals for each phase, including understanding existing models and comparing results.
+* Rohan suggests adding a comparative study and reducing the play space to define the final methodology.
+* Speaker 1 proposes calling the middle phase "explore models" and the final phase "compare and decide."
+* Krisa and Rohan agree on the importance of having clear goals and methodologies for each phase.
+* Arpad Dusa's Input and Meeting Conclusion
+* Arpad Dusa provides final input, emphasizing the importance of understanding and improving existing models.
+* Arpad Dusa suggests sharing the progress with him before submission.
+* The team discusses the need for another software to continue the meeting.
+* The meeting concludes with a plan to finalize the project phases and goals.
+
+= June 19 - 01:
+
+Transcript: https://otter.ai/u/ooqkI5MNsVfVKiHd03Y9Ck7vxEA?view=summary
+
+== Overview:
+
+The team discussed various deep learning models for mammography classification, focusing on ResNet, U-Net, and Mamba blocks. Islam Zidan proposed a hybrid model combining pre-trained ResNet encoders with U-Net decoders and Mamba blocks, aiming for better accuracy and interpretability. Verena and Rohan highlighted the importance of spatial context and resolution in image analysis. The team agreed to use U-Net as a starting point for their project, with plans to implement it in phases and discuss midterm pitch preparation, aiming for an eight to twelve-slide presentation. The Vietnamese mammography dataset was noted for its BI-RAD scores, while the ddsm dataset was confirmed to include them.
+
+== Action Items
+[ ] Prepare a presentation for the midterm pitch.
+[ ] Collaborate on the presentation slides, potentially using a shared document.
+[ ] Submit the presentation slides by the due date.
+== Outline
+=== Discussion on Midterm Preparation and Model Exploration
+* Arpad Dusa mentions the midterm pitch is on Saturday and asks if there are any questions or if they should jump right into it.
+* Islam Zidan discusses his study on the mammography classification problem from 2016, highlighting a network that combined ResNet and PGG, FCM ideas.
+* Islam Zidan explains his vision of integrating a pre-trained ResNet encoder with a normal decoder and Mamba blocks, and adding a YOLO module for attention.
+* Verena expresses interest in the combination of U-Net with Mamba but is unsure about YOLO.
+=== Explanation of ResNet and U-Net Models
+* Islam Zidan elaborates on the ResNet model, explaining the concept of residuals and how it helps in optimizing the loss function.
+* He describes the U-Net model, which includes both an encoder and a decoder, and how it connects the products of layers between the encoder and decoder.
+* Islam Zidan suggests replacing the left side of the U-Net with a pre-trained network to save time and effort.
+* Verena questions the relevance of Mamba for small cancer spots, and Rohan adds that high-resolution images might not benefit from attention-based models.
+=== Comparison of Models and Data Sets
+* Rohan explains the difference between classification and segmentation models, noting that ResNet is a classification model while U-Net and Mamba are segmentation models.
+* Islam Zidan discusses the accuracy metrics of different models, mentioning that ResNet 50 achieves around 86% accuracy.
+* Rohan clarifies that comparing ResNet with U-Net is not fair because they serve different purposes.
+* Islam Zidan recaps the potential use of U-Net for detecting suspicious regions and Mamba for placing them in the context of the whole mammography image.
+=== Discussion on Data Sets and Implementation Phases
+* Islam Zidan mentions the Vietnamese mammography data set, which includes BI-RAD scores, and the ddsm data set, which is more standardized.
+* Krisa confirms that the decision was to use the ddsm data set last time.
+* Rohan checks the ddsm data set and confirms it includes BI-RAD scores.
+* Islam Zidan suggests discussing implementation phases and checkpoints for the U-Net approach if the team agrees.
+=== Midterm Pitch Preparation
+* Verena reminds the team that the midterm pitch is due tomorrow and suggests preparing a presentation.
+* Rohan proposes using Google Docs to collaborate on the presentation, but Verena thinks it might take too long.
+* Arpad Dusa confirms the midterm pitch format, which includes a presentation of eight to twelve slides, with one minute per slide.
+* Islam Zidan asks if the slides can be shared, and Verena shares them in the chat.
+
+= June 12 -02: 
+Transcript: https://otter.ai/u/fmhKUkba0BBqqJizPXlpA2SER90?view=summary
+
+== Overview
+
+The team discussed their upcoming tasks, focusing on implementing and understanding various machine learning models. Islam Zidan will work on an LSTM model, while Arpad Dusa suggested breaking down complex tasks to understand their impact. They agreed to choose models to explore, such as CNN, YOLO, and end-to-end networks, and to prepare for a midterm on June 21st. They plan to divide the models to avoid redundancy and emphasized the importance of understanding the theoretical aspects rather than just implementing them. Arpad Dusa will add relevant literature to a Notion page, and Islam Zidan will compile a list of models and references.
+
+== Action Items
+[ ] Arpad will share the list of models and references on the Notion page by the end of the day.
+[ ] Each person will research the theory and architecture of the selected models (CNN, YOLO, end-to-end, etc.) and be prepared to discuss their findings at the next meeting.
+[ ] Islam will share the summary report on the future of the field, which might be of interest to the group.
+== Outline
+=== Discussion on Code Debugging and Model Understanding
+* Arpad Dusa suggests breaking down complex tasks to understand the code better, emphasizing the importance of debugging and adding print statements.
+* Islam Zidan agrees and mentions his task of implementing an LSTM model and the need to understand how each piece of code impacts the final result.
+* Arpad Dusa proposes writing a proposal to outline their goals and methods, reassuring that the plan will evolve over time.
+* Islam Zidan inquires about the midterm deadline, and Verena confirms it is on Saturday, June 21st.
+= Proposal for Model Exploration and Discussion
+* Islam Zidan suggests each team member choose a model to understand, implement, and discuss its advantages and disadvantages.
+* Verena proposes selecting a dataset and preparing for the next week's discussion.
+* Rohan and Verena discuss dividing the models to avoid repetition, with Rohan expressing a preference for exploring unfamiliar models.
+* Islam Zidan and Rohan agree on the importance of understanding the theory behind the models rather than just implementing them.
+= Listing and Researching Models
+* Islam Zidan proposes making a list of models to research, including CNN, YOLO, and end-to-end networks.
+* Rohan suggests familiarizing themselves with the theory of all models, even if they don't implement them.
+* Islam Zidan emphasizes the importance of understanding the architecture and principles of each model rather than specific details.
+* Arpad Dusa agrees to add literature to the Notion page for further research, and Islam Zidan offers to compile a list of references.
+= Finalizing Plans and Next Steps
+* Rohan and Islam Zidan discuss the importance of understanding the theory behind the models and preparing for the next week's discussion.
+* Arpad Dusa confirms he will add literature to the Notion page and suggests looking into the Mamba model as well.
+* Islam Zidan suggests leaving room for additional interesting findings during their research.
+* The meeting concludes with Rohan thanking everyone and Arpad Dusa promising to send the meeting links via WhatsApp.
+
+= June 12 - 01:
+Transcript: https://otter.ai/u/kgm4CjrzGna4d2khgk2Nd5nht8s?view=summary
+
+== Overview:
+
+The team discussed various breast cancer image datasets, including the ddsm dataset with 10,000 images, the CBIS-DDSM subset with 300 scans, and the Vietnamese vendor mammography dataset. They debated the use of CNNs versus YOLO for cancer detection, noting CNNs' interpretability and YOLO's speed. They also explored data preprocessing techniques and the importance of labeling accuracy. The team decided to use the CBIS-DDSM dataset for training and validation, with potential exploration of other datasets for robustness testing. They emphasized experimentation with different models and parameters to enhance understanding and performance.
+
+== Action Items
+[ ] Decide on the primary data set to use for training and testing the model.
+[ ] Investigate the CBIS-DDSM data set further and assess its suitability for the project.
+[ ] Explore the use of the U-Net segmentation model and compare it to other approaches like YOLO.
+[ ] Identify potential gaps or limitations in the current research on cancer detection in mammography and propose solutions to address them.
+[ ] Experiment with building neural networks from scratch to gain a deeper understanding of the process.
+== Outline
+=== Discussion on Data Sets and Segmentation
+* Arpad Dusa suggests using units for a beginner-friendly approach to segmentation.
+* Islam Zidan shares his findings on various data sets, including the ddsm data set with 10,000 images and the CBIS-DDSM subset with further labeling.
+* Islam Zidan mentions other data sets like the Vietnamese vendor mammography data set and the impressed research data set.
+* Verena confirms that the images are labeled, and Islam Zidan explains the different labeling methods used in the data sets.
+=== Labeling and Data Set Quality
+* Rohan discusses the quality of the ddsm data set, noting that some data is clinically labeled rather than pathologically labeled.
+* Islam Zidan and Rohan agree that the CBIS-DDSM data set is more reliable due to its pathological assessment.
+* Rohan mentions the presence of regions of interest data sets and masks for calcium detection.
+* Verena suggests using different data sets for training and testing to ensure the model's robustness and generalizability.
+=== Exploring Different Models and Libraries
+* Verena compares TensorFlow and PyTorch for image preprocessing and model training.
+* Islam Zidan discusses the pros and cons of CNNs and YOLO for cancer detection, noting his familiarity with CNNs.
+* Rohan and Islam Zidan agree on the benefits of CNNs for interpretability and the need for general preprocessing.
+* Arpad Dusa introduces the concept of U-Net for segmentation, explaining its process and potential for medical data.
+=== Decision on Data Set and Model Selection
+* Verena asks whether to use different models with the same data set or decide on a data set first and then use different models.
+* Islam Zidan suggests using the same data set with different models for comparison.
+* Rohan proposes starting with U-Net to get familiar with it before comparing it to other models.
+* Arpad Dusa mentions Mamba networks as another segmentation method and encourages experimentation with different models.
+=== Experimentation and Learning Approach
+* Arpad Dusa shares his approach to breaking code and modifying parameters to understand the model better.
+* Islam Zidan and Verena discuss the importance of experimenting with different models and learning from the process.
+* Arpad Dusa emphasizes the freedom to experiment and the value of understanding the model's behavior through modification.
+* The team agrees on the importance of learning from both successful and unsuccessful experiments.
+
+= June 5:
+Transcript: https://otter.ai/u/YXUW3pQDfr5VQcZO91392bAoxNQ?view=summary
+
+== Overview
+
+The team discussed the need to familiarize with different imaging techniques and decide on a dataset for their project. Arpad Dusa suggested starting with pre-processed, normalized datasets and exploring segmentation techniques like U-Net. Islam Zidan inquired about a decision map for dataset selection, but none was available. They agreed to collect various mammography datasets by next week and decide on the best one. Arpad Dusa will conduct background research and filter interesting findings in Notion. They also discussed the use of TensorFlow and PyTorch for segmentation models, with Islam mentioning Facebook's "segment anything" model.
+
+== Action Items
+[ ] Search for mammography data sets that are pre-processed and labeled.
+[ ] Provide a list of the data sets found and their key characteristics.
+[ ] Conduct background research on beginner-friendly computer vision projects.
+[ ] Investigate segmentation models available in Python, including the Facebook "Segment Anything" model.
+[ ] Explore the end-to-end convolutional network and YOLO models for mammography data.
+[ ] Compile findings in individual notebooks and share the most relevant ones in a collective notebook.
+== Outline
+=== Discussion on Data Set Selection and Pre-Processing
+* Speaker 3 emphasizes the need to familiarize with different types of imaging techniques and the importance of deciding on the data set and pre-processing requirements.
+* Arpad Dusa agrees and mentions the difficulty in planning ahead but suggests starting with pre-processed data sets of similar resolution and normalization.
+* Islam Zidan inquires about a decision tree or map to guide the selection of data sets and models, but Arpad Dusa responds that it has not been created yet.
+* Arpad Dusa explains the concept of segmentation using a model called "units" and suggests exploring this method, noting that it might be the safest approach for the project.
+=== Clarification on Segmentation Techniques
+* Islam Zidan seeks clarification on segmentation, mentioning its use in video tracking and questioning if it involves color channel correlation.
+* Arpad Dusa explains that segmentation in this context is based on shape tracking using grayscale images.
+* Speaker 3 suggests combining size and color components for segmentation, which Arpad Dusa agrees is a viable approach.
+* Islam Zidan asks about the specific criteria for searching data sets, and Speaker 3 advises looking for pre-processed and normalized mammography data sets.
+=== Planning for Data Set Collection and Analysis
+* Speaker 3 proposes collecting all available data sets and making a final decision next week on which one to proceed with.
+* Arpad Dusa agrees and mentions doing background research and finding beginner-friendly project guidelines.
+* Speaker 3 suggests comparing the advantages and disadvantages of TensorFlow and PyTorch for the project.
+* Islam Zidan mentions familiarity with TensorFlow and notes the availability of segmentation models in Python, specifically mentioning a model produced by Facebook.
+=== Exploring Segmentation Models and Resources
+* Arpad Dusa discusses Facebook's segmentation model called "segment anything" and their vector database, highlighting their contributions to geometrical deep learning.
+* Speaker 3 mentions finding a report on breast tumor segmentation using Python segmentation models.
+* Islam Zidan shares finding two models: an end-to-end convolution network model available on GitHub and a YOLO model, which Arpad Dusa confirms is a famous computer vision model.
+* The conversation concludes with a reminder of the remaining meeting time and a consensus on the next steps, including collecting data sets and conducting further research.
+
+= May 31 - 02:
+Transcript: https://otter.ai/u/cbBhsSTulj1B-PDyqBcu58lNtzw?view=summary
+
+== Overview
+
+The team discussed the next stages of their project, focusing on implementing and modifying architectures to address gaps, packaging them into a product, and presenting findings. Arpad emphasized the importance of shooting high and learning from the process. They debated using different CNN models, considering computational limitations, and proposed using pre-trained models to save time. The team agreed to research data sets, particularly mammograms, and explore thermographies for their lower computational cost. They also discussed setting up GitHub repositories and defining roles based on team members' strengths and interests. The goal for the next week is to identify suitable data sets and understand preprocessing techniques.
+
+== Action Items
+[ ] Research and identify available data sets for mammogram images, including any labels or annotations.
+[ ] Investigate data preprocessing techniques, such as downsampling and segmentation, to make the data more suitable for the CNN models.
+[ ] Explore the computational requirements and limitations of different CNN models, and how they might be affected by the chosen data set.
+[ ] Fill out the roles and responsibilities chart to identify individual strengths and interests within the group.
+== Outline
+=== Project Structure and Expectations
+* Islam Zidan discusses the stages of the project: implementing or modifying architectures, packaging them into a product, and presenting the findings.
+* Arpad Dusa explains the format of the final pitch, emphasizing the importance of shooting high and not worrying too much about presentation.
+* Islam Zidan suggests that the first phase should include learning about CNNs, deep learning, and background reviews on cancer definitions.
+* Arpad Dusa offers to provide additional resources and explanations to help the team learn more about segmentation and other topics.
+=== Computational Limitations and Model Comparison
+* Krisa raises concerns about the computational time required to train different CNN models, given the limited HPC resources.
+* Rohan suggests using a small dataset to compare different pre-trained models, which would still fulfill the scientific purpose even if not robust.
+* Islam Zidan proposes adjusting hyperparameters and the number of epochs to fit within computational limits, but acknowledges the difficulty in estimating exact times.
+* Rohan suggests training a model on a small dataset and then adding more data incrementally without retraining the entire model.
+=== Training and Evaluation Strategies
+* Islam Zidan explains the concept of pre-trained models and how they can be used to save computational time.
+* Rohan suggests comparing the same model with different amounts of data to understand its evolution and performance.
+* Islam Zidan discusses the trade-offs between training a model from scratch and using pre-trained models, emphasizing the learning experience.
+* Verena and Arpad Dusa emphasize that the project is a learning experience and not necessarily about developing a new product.
+=== Data Collection and Preprocessing
+* Islam Zidan suggests finding labeled data, such as mammograms, for training and validation.
+* Verena mentions the possibility of using mammograms, ultrasound, or MRI data, but notes that mammograms are more common and easier to find.
+* Rohan and Islam Zidan discuss the computational expense of different data types and the possibility of downsampling or compressing images.
+* Verena proposes looking into thermographies as an alternative, which are less computationally expensive and commonly used for routine checkups.
+=== Role Assignments and Team Collaboration
+* Islam Zidan introduces the idea of defining roles based on team members' strengths and interests, with a focus on deep learning and project-specific roles.
+* Verena agrees and suggests creating a chart for each team member to identify their strengths and areas of interest.
+* Rohan supports the idea of everyone working on all aspects in the early phases to gain a comprehensive understanding.
+* Islam Zidan emphasizes the importance of collaboration and learning from different perspectives to improve the project outcomes.
+=== Next Steps and Homework Assignments
+* Islam Zidan summarizes the objectives for the next week: researching available data sets, understanding preprocessing techniques, and identifying physiological features used by doctors to diagnose cancer.
+* Krisa mentions the importance of knowing the computational resources available for future work.
+* Rohan suggests using the least computationally expensive data type even if more resources are available.
+* Arpad Dusa encourages the team to reach out with any questions and emphasizes the learning experience over the final product.
+
+= May 31 - 01:
+Transcript: https://otter.ai/u/3jvUH-y6esVYshWnhw9EMuHhMdg?view=summary
+== Overview
+The team discussed a deep learning project focused on breast cancer diagnosis using image modalities like mammography. They considered using a pre-trained CNN model for transfer learning, emphasizing binary or probabilistic classification. Concerns about computational feasibility were raised, with suggestions to reduce data complexity or use limited resources effectively. They explored using Google Colab for free GPU time, offering 150 hours weekly across five accounts. The project could be structured into three stages: applying known architectures, identifying limitations, and improving efficiency or generalizability. The goal is to create a scientific, result-driven thesis with practical applications.
+
+== Action Items
+[ ] Investigate pre-trained deep learning models that could be used for the breast cancer classification task.
+[ ] Explore ways to reduce the computational complexity of the project, such as using smaller batches of images or simpler image processing techniques.
+[ ] Document the limitations and gaps in the current state-of-the-art approaches, and identify areas for potential improvements.
+[ ] Evaluate the feasibility of using different computational resources, such as Google Colab or Cargon, to support the project's computational requirements.
+[ ] Prioritize the available computational resources and document the findings in the project notebook.
+== Outline
+=== Project Scope and Image Modalities
+* Rohan discusses the inability to share his screen and suggests following a PDF in Notion.
+* Rohan and Islam Zidan discuss various image modalities for the project, including mammography, ultrasound, and MRI.
+* Rohan explains the bi-rads classification scale for breast cancer diagnosis, emphasizing the binary or probabilistic nature of the classification problem.
+* Rohan suggests using a CNN with a pre-trained model for transfer learning, reducing the need to start from scratch.
+=== Computational Feasibility and Alternatives
+* Rohan mentions a conversation with Alfie about the computational feasibility of the project.
+* Verena suggests reducing the complexity of imaging data to reduce computational power.
+* Rohan proposes using a limited number of images to study the effect on model accuracy.
+* Verena highlights the issue of asymmetrical data in breast cancer research, emphasizing the need for balanced datasets.
+=== Deep Learning vs. Classifiers
+* Rohan and Verena discuss the differences between deep learning and traditional classifiers.
+* Rohan suggests using a pre-trained model with final layers as a linear model for deep learning classification.
+* Islam Zidan questions the necessity of deep learning when classifiers can achieve similar results.
+* Verena explains that classifiers can use tabular data without images, reducing computational requirements.
+=== Exploring Pre-trained Models and Data Sets
+* Rohan and Islam Zidan discuss the potential of using pre-trained models and replicating results from existing studies.
+* Rohan suggests comparing different pre-trained models to see their performance on the project's data.
+* Arpad Dusa mentions the possibility of turning the project into a scientific study by comparing models or tweaking hyperparameters.
+* Arpad suggests using Google Colab for computational resources, highlighting the availability of free GPUs.
+=== Scientific Project Structure and Stages
+* Islam Zidan proposes a three-stage project structure: applying known architectures, identifying limitations, and implementing improvements.
+* Islam suggests focusing on code efficiency, generalizability, and user-friendliness for doctors.
+* The team discusses the potential for a result-driven thesis, emphasizing the importance of scientific rigor and reproducibility.
+* The conversation concludes with a plan to explore various computational resources and data sets to support the project's goals.
