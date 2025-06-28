@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Workflow & Onboarding Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f6f8fa;
+        }
+        .wiki-container {
+            max-width: 980px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 1px solid #d0d7de;
+            border-radius: 6px;
+        }
+        .wiki-header {
+            border-bottom: 1px solid #d0d7de;
+        }
+        .wiki-body h1, .wiki-body h2, .wiki-body h3 {
+            border-bottom: 1px solid #d0d7de;
+            padding-bottom: 0.3em;
+            margin-top: 24px;
+            margin-bottom: 16px;
+        }
+        .wiki-body h1 {
+            font-size: 2em;
+            font-weight: 600;
+        }
+        .wiki-body h2 {
+            font-size: 1.5em;
+            font-weight: 600;
+        }
+        .wiki-body h3 {
+            font-size: 1.25em;
+            font-weight: 600;
+        }
+        .wiki-body p, .wiki-body ul, .wiki-body ol {
+            margin-bottom: 16px;
+            line-height: 1.6;
+            color: #24292f;
+        }
+        .wiki-body li {
+            margin-bottom: 4px;
+        }
+        .wiki-body ul, .wiki-body ol {
+            padding-left: 2em;
+        }
+        .wiki-body strong {
+            font-weight: 600;
+        }
+        .wiki-body code {
+            font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+            background-color: rgba(175,184,193,0.2);
+            padding: .2em .4em;
+            margin: 0;
+            font-size: 85%;
+            border-radius: 6px;
+        }
+        .wiki-body pre {
+            background-color: #f6f8fa;
+            border-radius: 6px;
+            font-size: 85%;
+            line-height: 1.45;
+            overflow: auto;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+        .wiki-body pre code {
+            background-color: transparent;
+            padding: 0;
+            margin: 0;
+            font-size: 100%;
+        }
+        .info-box {
+            background-color: #ddf4ff;
+            border: 1px solid #91d5ff;
+            border-radius: 6px;
+            padding: 16px;
+        }
+    </style>
+</head>
+<body class="text-gray-800 p-4 md:p-8">
+
+    <div class="wiki-container">
+        <!-- Wiki Header -->
+        <div class="wiki-header p-4 flex justify-between items-center">
+            <h1 class="text-xl font-semibold">Project Workflow & Onboarding Guide</h1>
+            <span class="text-sm text-gray-500">Last updated: June 28, 2025</span>
+        </div>
+
+        <!-- Wiki Body -->
+        <div class="wiki-body p-6 md:p-8">
+            <p>This document is your central guide for our breast cancer detection project. Its purpose is to create a smooth, consistent, and collaborative workflow for everyone. Please read it carefully and refer back to it whenever you have questions about our process.</p>
+
+            <div class="info-box my-6">
+                <h2 class="text-lg font-bold mb-2">Onboarding Checklist for New Members</h2>
+                <p>To get full access to all our project tools, please provide the following information to Eslam.</p>
+                <ul class="list-disc list-inside">
+                    <li><strong>Your GitHub Username:</strong> For access to the code repository.</li>
+                    <li><strong>Your Google Account Email:</strong> For access to the shared dataset on Google Drive.</li>
+                    <li><strong>Your Weights & Biases Username or Email:</strong> For access to the team's experiment tracking dashboard.</li>
+                </ul>
+            </div>
+            
+            <p>Our workflow is built on three key tools:</p>
+            <ol class="list-decimal">
+                <li><strong>GitHub:</strong> For versioning our code.</li>
+                <li><strong>DVC (Data Version Control):</strong> For versioning our large dataset.</li>
+                <li><strong>Weights & Biases (W&B):</strong> For tracking our experiments.</li>
+            </ol>
+
+            <h2>1. GitHub & Code Collaboration</h2>
+            <p>GitHub will host all our source code. We will use a simple and effective workflow to ensure we can all work in parallel without conflicts.</p>
+            
+            <h3>1.1. Getting Started</h3>
+            <ol class="list-decimal">
+                <li><strong>Accept the Invitation:</strong> The project lead will invite you to the GitHub repository via your GitHub username. You will receive an email or a notification on your GitHub dashboard. Please accept it.</li>
+                <li><strong>Install Git:</strong> If you don't have Git installed, download it from <a href="https://git-scm.com/downloads" class="text-blue-600 hover:underline">git-scm.com</a>.</li>
+                <li><strong>Clone the Repository:</strong> Once you have access, clone the repository to your local machine. Open your terminal or command prompt, navigate to where you want to store the project, and run:
+                    <pre><code>git clone https://github.com/EslamAboelfadl9000/breast-cancer-detection-project.git</code></pre>
+                    You can find the URL on the main repository page by clicking the green <code>&lt; &gt; Code</code> button.
+                </li>
+            </ol>
+
+            <h3>1.2. Our Repository Structure</h3>
+            <p>Our project folders are organized to keep things clean. Here's what each one is for:</p>
+            <ul>
+                <li><code>/src</code>: <strong>Source Code.</strong> All of our Python scripts go here.
+                    <ul class="list-disc list-inside ml-4">
+                        <li><code>/src/models</code>: Scripts for training each of our different models.</li>
+                        <li><code>/src/data</code>: Scripts for data preprocessing, augmentation, or loading.</li>
+                    </ul>
+                </li>
+                <li><code>/data</code>: <strong>Data Files.</strong> This folder is managed by DVC. It contains:
+                    <ul class="list-disc list-inside ml-4">
+                         <li><code>/data/raw</code>: The original, untouched dataset.</li>
+                         <li><code>/data/processed</code>: Any pre-processed versions of the data we create.</li>
+                    </ul>
+                </li>
+                <li><code>/notebooks</code>: <strong>Jupyter Notebooks.</strong> Use this for exploratory data analysis (EDA) and initial prototyping.</li>
+                <li><code>/docs</code>: <strong>Documentation.</strong> This can hold meeting notes, research papers, or drafts of our final report.</li>
+                <li><code>/results</code>: <strong>Final Outputs.</strong> This is for storing final, presentation-ready assets.</li>
+                <li><code>README.md</code>: The front page of our project.</li>
+            </ul>
+
+            <h3>1.3. Our Branching Workflow (The Golden Rule)</h3>
+            <p>We use a simple workflow called <strong>GitHub Flow</strong>. The logic is easy to remember:</p>
+            <blockquote class="pl-4 border-l-4 border-gray-300 italic my-4">
+                The <code>main</code> branch is sacred. It must <em>always</em> contain working, stable code. No one ever pushes code directly to <code>main</code>. All work happens on separate branches.
+            </blockquote>
+            <p>A <strong>branch</strong> is simply a personal copy of the codebase where you can work on a new feature or fix without affecting anyone else. Create a new branch for <em>every single task</em>, no matter how small.</p>
+
+            <h3>1.4. Your Day-to-Day Workflow (Step-by-Step)</h3>
+            <ol class="list-decimal">
+                <li><strong>Get the Latest Code:</strong>
+                    <pre><code># Make sure you are on the main branch
+git checkout main
+
+# Pull the latest changes from GitHub
+git pull</code></pre>
+                </li>
+                <li><strong>Create Your Branch:</strong>
+                    <pre><code># Example: git checkout -b feature/implement-efficientnet
+git checkout -b &lt;branch-name&gt;</code></pre>
+                </li>
+                <li><strong>Do Your Work:</strong> Write your code, create your notebooks, and save your files.</li>
+                <li><strong>Commit Your Changes:</strong>
+                    <pre><code># Stage your changed files for the commit
+git add &lt;file1&gt; &lt;file2&gt;
+
+# Commit the changes with a clear message
+git commit -m "feat: add initial EfficientNet model structure"</code></pre>
+                </li>
+                <li><strong>Push Your Branch:</strong>
+                    <pre><code>git push -u origin &lt;branch-name&gt;</code></pre>
+                </li>
+                <li><strong>Create a Pull Request (PR):</strong> Go to the repository on GitHub. You will see a green button to "Compare & pull request". Click it, add a title and description, and assign a reviewer from the team.</li>
+            </ol>
+
+            <h2>2. Data Management with DVC & Google Drive</h2>
+            <p>Our dataset is ~5 GB, which is too large to store in Git. We use DVC to manage it.</p>
+            
+            <h3>2.1. What is DVC?</h3>
+            <p>Think of DVC as "Git for Data". It creates small "pointer files" that we save in Git. These pointers tell DVC where to download the actual large data files from our shared Google Drive.</p>
+
+            <h3>2.2. First-Time Setup (For All Team Members)</h3>
+            <h4><strong>Prerequisites (Eslam's Responsibility)</strong></h4>
+            <p>Eslam must share the Google Drive folder containing the dataset with each team member's Google account email, giving them <strong>"Editor"</strong> access.</p>
+            <h4><strong>Your Setup Steps</strong></h4>
+            <ol class="list-decimal">
+                <li><strong>Install DVC & Google Drive Support:</strong>
+                    <pre><code>pip install "dvc[gdrive]"</code></pre>
+                </li>
+                <li><strong>Configure Your Local DVC:</strong> Our team uses a shared "App" credential to identify our tool to Google. In your terminal, run these two commands to save them securely on your local machine.
+                    <p><strong>Set the Client ID:</strong></p>
+                    <pre><code>dvc remote modify gdrive-storage --local gdrive_client_id 92418864442-nnkfi5buaincs2r85ecg9n1i7n0mh8im.apps.googleusercontent.com</code></pre>
+                    <p><strong>Set the Client Secret:</strong></p>
+                    <pre><code>dvc remote modify gdrive-storage --local gdrive_client_secret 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</code></pre>
+                </li>
+                <li><strong>Pull the Data:</strong> Run the <code>dvc pull</code> command. The first time you do this, a browser window will open. **Log in with your own Google account** (the one the folder was shared with) and grant permission.
+                    <pre><code>dvc pull</code></pre>
+                </li>
+            </ol>
+
+            <h3>2.3. DVC Workflow & Safety Checklist</h3>
+            <ul class="list-disc list-inside">
+                <li><strong>Do I need to <code>dvc push</code>?</strong> No, Eslam has already pushed the initial data.</li>
+                <li><strong>When should I <code>dvc pull</code>?</strong> Run <code>dvc pull</code> after you <code>git pull</code> or `git checkout` to ensure your data is always in sync with your code.</li>
+                <li><strong>Safety First:</strong> Never commit large files (`.zip`, `.jpg`) to Git. Always work on a branch.</li>
+            </ul>
+
+            <h2>3. Experiment Tracking with Weights & Biases (W&B)</h2>
+            <p>W&B is our dashboard for every experiment. It automatically saves our model's performance, hyperparameters, and GPU usage.</p>
+            
+            <h3>3.1. First-Time Setup</h3>
+            <ol class="list-decimal">
+                <li><strong>Create Account:</strong> Sign up for a free account at <a href="https://wandb.ai/site" class="text-blue-600 hover:underline">wandb.ai</a>.</li>
+                <li><strong>Install Library:</strong> <pre><code>pip install wandb</code></pre></li>
+                <li><strong>Login:</strong> In your terminal, run <pre><code>wandb login</code></pre> and paste your API key.</li>
+                <li><strong>Join the Team:</strong> Accept the invitation to join the <strong><code>Techlabs-Breast_Cancer_detection</code></strong> team on W&B.</li>
+            </ol>
+
+            <h3>3.2. The Experiment Protocol</h3>
+            <p>To keep our results organized, always use this `wandb.init()` block at the start of your training scripts.</p>
+            <pre><code>import wandb
+
+wandb.init(
+    # Set the entity to our team name
+    entity="Techlabs-Breast_Cancer_detection",
+    # Set the project so all runs are grouped together
+    project="breast-cancer-detection",
+    # Give your specific run a unique name
+    name="resnet-initials-description", # e.g., resnet-JA-baseline-run
+    # Track hyperparameters and run metadata
+    config={
+        "architecture": "ResNet50",
+        "dataset": "CBIS-DDSM-5GB",
+        "learning_rate": 0.001,
+        "optimizer": "adam",
+        "epochs": 15,
+        "batch_size": 32,
+    }
+)
+config = wandb.config # Allows you to access the config values</code></pre>
+            <p>Before running an experiment, <strong>you must update the <code>config</code> dictionary</strong>. Use the naming convention <code>{model_name}-{your_initials}-{short_description}</code> for the run `name`.</p>
+
+            <h3>3.3. Analyzing Results</h3>
+            <p>Once you start your script, go to our team's project page: <a href="https://wandb.ai/Techlabs-Breast_Cancer_detection/breast-cancer-detection" class="text-blue-600 hover:underline">https://wandb.ai/Techlabs-Breast_Cancer_detection/breast-cancer-detection</a> to see your run live.</p>
+
+        </div>
+    </div>
+</body>
+</html>
