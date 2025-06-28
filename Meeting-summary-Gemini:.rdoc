@@ -1,0 +1,146 @@
+= Meeting - June 26
+Transcript 1 (Data Preprocessing): https://otter.ai/u/XRO7nKLahF2jkOh9KHXEtugfSd8?view=summary
+Transcript 2 (Documentation & Tooling): https://otter.ai/u/ccN7U1aR-ts7DHPu5QdkjAPpyAI?view=summary
+
+== Overview
+The team discussed data preprocessing challenges, particularly cleaning and structuring the mammography images and masks for a segmentation model. Rohan highlighted issues with broken image paths and sought guidance on labeling. The importance of having a balanced dataset for accurate training was emphasized.
+
+A key discussion point was project documentation and collaboration. The team evaluated using GitHub vs. Notion, with a consensus on preferring a centralized GitHub repository to avoid using multiple tools and running into Notion's collaboration limits. The use of DVC for data versioning and Weights & Biases for experiment tracking was confirmed as the standard for the project.
+
+== Action Items
+[ ] [Team] Explore data versioning using DVC and investigate GitHub's contribution tools.
+[ ] [Team] Perform exploratory data analysis, including checking for data balance and visualizing the dataset to gain insights.
+[ ] [Team] Implement the data preprocessing and structuring steps to prepare the dataset for model training.
+[ ] [Eslam] Set up the GitHub repository project structure, including folders for raw data, processed data, notebooks, and results.
+[ ] [Eslam] Set up DVC, Google Run, and Weights & Biases, and document the steps.
+
+== Outline
+=== Data Preprocessing & Structuring
+
+Addressing broken image paths in CSV files.
+
+Structuring data for segmentation (images, masks, labels).
+
+Using PyTorch tensors to reshape and stack data.
+
+Ensuring data balance (e.g., malignant vs. benign cases).
+=== Project Documentation Tools
+
+Comparing GitHub and Notion.
+
+Notion's block limitations in collaborative settings.
+
+Consensus on using GitHub as the central repository for all documents and code.
+=== Collaboration Tools & Workflow
+
+Setting up the project with DVC for data versioning.
+
+Using Weights & Biases for tracking model changes and metrics.
+
+Understanding the Pull Request (PR) and code review process in GitHub.
+=== Project Goals & Learning
+
+Gaining practical experience in building models, handling real-world data, and team collaboration.
+
+Focusing on scientific comparisons and evaluations of model performance.
+
+= Meeting - June 19
+Transcript 1 (Model Discussion): https://otter.ai/u/ooqkI5MNsVfVKiHd03Y9Ck7vxEA?view=summary
+Transcript 2 (Project Phases): https://otter.ai/u/r8iR60_XoJLaUQd5GifU16kof7s?view=summary
+Transcript 3 (Timeline & Presentation): https://otter.ai/u/AlM4ceUC3KNW3Auu6uELnTEggQg?view=summary
+
+== Overview
+The team established a four-phase timeline for the project: Study (June), Experimental (July), Contribution (August), and Product Delivery (September), setting the goal to finish experiments by mid-July. A key discussion revolved around model selection for mammography classification, comparing ResNet, U-Net, and Mamba blocks. The team agreed to use U-Net as a starting point, with a proposed hybrid model combining a pre-trained ResNet encoder with a U-Net decoder. The need for additional slides to detail progress, including datasets, techniques, and theoretical background, was also addressed.
+
+== Action Items
+[ ] [Team] Continue working on the presentation slides and update the group with new content.
+[ ] [Team] Decide on the final dataset to be used for the project.
+[ ] [Team] Begin implementing and understanding existing models for breast cancer detection, starting with U-Net.
+
+== Outline
+=== Project Timeline & Phases
+
+Defined four project phases: Study, Experimental, Contribution, Product Delivery.
+
+Coordinated around team availability, exams, and thesis schedules.
+
+Agreed to start the contribution phase in mid-July.
+=== Model Architecture Discussion
+
+Explored a hybrid model combining ResNet (encoder), U-Net (decoder), and Mamba blocks.
+
+Compared classification models (ResNet) vs. segmentation models (U-Net).
+
+Discussed the importance of spatial context and image resolution for model performance.
+
+Agreed to start with U-Net as the baseline segmentation model.
+=== Presentation & Pitch Preparation
+
+Discussed the need for more slides covering progress, datasets, and theory.
+
+Planned for an 8-12 slide midterm pitch presentation.
+=== Dataset Review
+
+Briefly reviewed the Vietnamese mammography dataset and the CBIS-DDSM dataset, confirming DDSM includes BI-RADS scores.
+
+= Meeting - June 12
+Transcript 1 (Dataset Discussion): https://otter.ai/u/kgm4CjrzGna4d2khgk2Nd5nht8s?view=summary
+Transcript 2 (Model Exploration): https://otter.ai/u/fmhKUkba0BBqqJizPXlpA2SER90?view=summary
+
+== Overview
+The team discussed upcoming tasks, focusing on the initial exploration of different machine learning models. The group agreed to divide and research various architectures (CNN, YOLO, end-to-end networks, Mamba) to understand their theoretical aspects, advantages, and disadvantages. The importance of experimentation and learning from breaking/modifying code was emphasized. The team also reviewed several breast cancer image datasets, including DDSM, CBIS-DDSM, and a Vietnamese dataset, ultimately deciding to use CBIS-DDSM for its reliability and pathological assessments.
+
+== Action Items
+[ ] [Arpad] Add relevant literature on different models to the Notion page.
+[ ] [Team] Each member to research the theory and architecture of the selected models.
+[ ] [Team] Decide on the primary dataset to use for training (consensus on CBIS-DDSM).
+[ ] [Team] Investigate U-Net as a potential segmentation model to start with.
+[ ] [Islam] Compile a list of models and references discussed.
+
+== Outline
+=== Dataset Analysis
+
+Compared DDSM, CBIS-DDSM, and Vietnamese mammography datasets.
+
+Discussed data quality, labeling (clinical vs. pathological), and the importance of BI-RADS scores.
+
+Decided on the CBIS-DDSM dataset as the primary source.
+=== Model Exploration Strategy
+
+Agreed to divide and research different models (CNN, YOLO, U-Net, Mamba).
+
+Emphasized understanding the theory and architecture over immediate implementation.
+=== Team Tasks & Workflow
+
+Arpad to provide literature resources.
+
+Islam to work on an LSTM model as a learning task and compile references.
+
+The team to prepare for a midterm presentation on June 21st.
+=== Learning Approach
+
+Encouraged breaking down complex code and experimenting with parameters to gain a deeper understanding.
+
+= Meeting - June 5
+Transcript: https://otter.ai/u/YXUW3pQDfr5VQcZO91392bAoxNQ?view=summary
+
+== Overview
+The team discussed the initial scope of the project, emphasizing the need to familiarize themselves with different imaging techniques and decide on a suitable dataset. Arpad suggested starting with pre-processed, normalized datasets to simplify the initial steps and recommended exploring segmentation techniques like U-Net. The team agreed that the homework for the week would be to collect and review various mammography datasets.
+
+== Action Items
+[ ] [Team] Search for and compile a list of pre-processed and labeled mammography datasets.
+[ ] [Arpad] Conduct background research on beginner-friendly computer vision projects and filter findings in Notion.
+[ ] [Team] Investigate segmentation models in Python, including Facebook's "Segment Anything" model.
+
+= Meeting - May 31
+Transcript 1 (Project Scope): https://otter.ai/u/3jvUH-y6esVYshWnhw9EMuHhMdg?view=summary
+Transcript 2 (Roles & Data): https://otter.ai/u/cbBhsSTulj1B-PDyqBcu58lNtzw?view=summary
+
+== Overview
+The team discussed the overall project structure, breaking it down into stages: applying known architectures, identifying limitations, and implementing improvements. A key concern was computational feasibility. The use of pre-trained models for transfer learning and free GPU time via Google Colab were proposed as solutions. The team also decided to begin researching available datasets (mammograms and thermographies) and to define team roles based on individual strengths and interests.
+
+== Action Items
+[ ] [Team] Research and identify available datasets for mammogram images, including labels and annotations.
+[ ] [Team] Investigate data preprocessing techniques like downsampling and segmentation.
+[ ] [Team] Explore the computational requirements of different CNN models.
+[ ] [Team] Fill out a roles and responsibilities chart.
