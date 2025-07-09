@@ -1,6 +1,83 @@
 = Meeting Summaries & Transcripts
 This page contains a running log of our weekly team meetings. The most recent meeting is always at the top.
 
+= July 03 - 02:
+Transcript: https://otter.ai/u/Q1kJInZBHQejgXsaiiQBZ2-AlX0?view=summary
+
+== Overview: 
+The team discussed the next steps for setting up a basic model, focusing on image processing and data loading. Islam Zidan offered to provide a guide on GitHub and Weights & Biases. Verena and Krisa confirmed receiving the GitHub invitation. Arpad Dusa emphasized starting with 25 images for initial testing and suggested resizing and normalizing the images. Islam mentioned using contrast-limited adaptive histogram equalization but noted its complexity. The team agreed on an iterative process and stressed the importance of using separate branches for data processing. They plan to meet next week to review progress and finalize the approach.
+
+== Action Items
+[ ] Resize and normalize the 20-25 image dataset.
+[ ] Investigate preprocessing techniques like contrast-limited adaptive histogram equalization and share findings.
+[ ] Set up branches for individual work and merge the agreed-upon approach into the main branch.
+[ ] Continue with setting up a basic unit and the Data Loader part.
+== Outline
+=== Setting Up the Basic Model and Data Loader
+* Arpad Dusa outlines the next steps: setting up a basic model, preparing images, and working on the data loader.
+* Islam Zidan offers to provide additional support, including guides on GitHub and Weights & Biases.
+* Verena suggests that Islam Zidan should not spend extra time and that they can explore the project themselves.
+* Islam Zidan confirms receipt of the Gmail account from Krisa and discusses the GitHub invitation process.
+=== Accessing GitHub and Google Drive
+* Islam Zidan offers to add other accounts to the GitHub project and asks for the Gmail accounts to be connected.
+* Verena and Krisa confirm they have received the GitHub invitation and are using their Gmail accounts for it.
+* Islam Zidan mentions providing access to the DVC for data management and offers help with any issues related to pulling data from the cloud.
+* Verena and Arpad Dusa discuss starting with a small dataset of 25 images for initial testing.
+=== Initial Data Processing and Unit Architecture
+* Arpad Dusa advises starting with a small dataset to speed up the process and get initial results.
+* Islam Zidan asks if they should focus only on data processing or also build a small unit architecture.
+* Arpad Dusa suggests pushing the unit architecture but emphasizes the clear target is data processing.
+* Islam Zidan and Arpad Dusa discuss the need for resizing and normalization of images, with Arpad Dusa mentioning the importance of maintaining image ratios.
+=== Exploring Pre-Processing Techniques
+* Islam Zidan shares a technique called contrast-limited adaptive histogram equalization, which enhances local contrast in images.
+* Arpad Dusa acknowledges the complexity of the technique and suggests it might not be the best approach for their project.
+* Islam Zidan and Arpad Dusa agree on the iterative nature of the process and the likelihood of multiple iterations.
+* Islam Zidan confirms understanding of resizing and normalization, and Verena agrees as well.
+=== Merging Data and Using Branches
+* Arpad Dusa discusses the need to merge input images, masks, and labels into a single dataset for the unit.
+* Islam Zidan emphasizes the importance of using branches for individual processing and merging the best approach into the main branch.
+* Krisa confirms understanding and asks for clarification on setting up units, rescaling, and normalizing images.
+* Arpad Dusa encourages open communication and offers support for any questions that arise during the project.
+
+= July 03 - 01:
+Transcript: https://otter.ai/u/Fs41wKeYEn8y3kv6PQptVjHqXPk?view=summary
+
+== Overview:
+
+Islam Zidan discussed setting up GitHub and connecting data to Google Drive. Rohan's notebook on GitHub was reviewed, highlighting data set combinations and image analysis. Key findings included the distribution of mass shapes, margins, and pathology, revealing imbalances. Islam suggested preprocessing steps like handling missing data, feature engineering, and model-specific preprocessing. Data augmentation techniques such as rotation, flipping, and contrast adjustments were discussed to prevent overfitting. The team agreed on the need for careful preprocessing and thoughtful feature engineering before model training.
+
+== Action Items
+[ ] Explore the data further and discuss how to handle the imbalanced classes and missing data.
+[ ] Decide on the final output the model should predict (e.g., cancer vs. no cancer, or malignant vs. benign vs. benign without callback).
+[ ] Implement the general data preprocessing steps, such as image resizing, normalization, and potential data augmentation.
+
+== Outlin:
+=== Setting Up GitHub and Data Connections
+* Islam Zidan explains the setup of GitHub, Weights and Biases, and DVC, noting that connecting to Google Drive was messy but now straightforward.
+* Islam mentions that most of the setup is documented in GitHub and apologizes for not connecting Verena earlier.
+* Verena and Krisa confirm they have not yet accessed Rohan's notebook on GitHub.
+* Islam shares his screen to show Rohan's findings, including the DICOM info and data set combinations.
+=== Exploring Rohan's Notebook and Data Set
+* Islam details Rohan's notebook, which includes image display, region of interest masks, and data IDs like density and image type.
+* Islam explains the abnormality IDs, including different types of calcification and pathology classifications.
+* Islam shows graphs based on the data set, highlighting the distribution of mass shapes and margins.
+* Islam notes the imbalance in pathology distribution and the need to address missing data and classification issues.
+=== Discussion on Data Classification and Preprocessing
+* Islam discusses the need to group rare categories and simplify features, as well as handle missing data.
+* Verena asks about the classes and labels in the data set, and Islam explains the malignant, benign, and benign without callback classes.
+* Krisa inquires about the benign without callback class, and Islam clarifies it means the case does not require further analysis.
+* Islam and Krisa discuss the classification of all cancer images and the potential for the model to identify cancer and classify its type.
+=== Preprocessing Steps and Feature Engineering
+* Islam outlines the preprocessing steps, including handling missing data, cleaning data, and feature engineering.
+* Islam suggests dividing preprocessing into two sections: general preprocessing and model-specific preprocessing.
+* Islam explains the importance of normalizing images, resizing, and standardizing pixels between zero and one.
+* Islam discusses data augmentation techniques like rotation, flipping, and contrast adjustments to prevent overfitting.
+=== Data Augmentation and Model Preparation
+* Krisa asks about the application of data augmentation techniques, and Islam explains the uniform distribution of rotations.
+* Arpad Dusa clarifies that data augmentation enhances the number of images and discusses the various transformations possible.
+* Islam recaps the need for further data exploration, cleaning, and deciding on stable features for the model.
+* Islam emphasizes the importance of normalization and standardization for all models, with additional preprocessing depending on the model.
+
 = June 26 - 02:
 Transcript: https://otter.ai/u/ccN7U1aR-ts7DHPu5QdkjAPpyAI?view=summary
 == Overview
