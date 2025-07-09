@@ -1,3 +1,43 @@
+= Meeting - July 03
+Transcript 1 (Setup & Data Loading): https://otter.ai/u/Fs41wKeYEn8y3kv6PQptVjHqXPk?view=summary
+Transcript 2 (Preprocessing & Augmentation): https://otter.ai/u/Q1kJInZBHQejgXsaiiQBZ2-AlX0?view=summary
+
+== Overview
+The team discussed the next steps for the project, focusing on data processing and setting up a basic model. A review of Rohan's initial notebook revealed imbalances in the dataset's mass shapes, margins, and pathology classifications that need to be addressed. The team agreed on a general preprocessing pipeline including handling missing data, resizing/normalizing images, and using data augmentation (rotation, flipping, contrast adjustments) to prevent overfitting. The immediate plan is to start with a small subset of 20-25 images to test the data loading and basic U-Net architecture before applying techniques to the full dataset. It was stressed that all data processing work should be done on separate Git branches.
+
+== Action Items
+[ ] [Team] Resize and normalize the initial 20-25 image dataset for testing.
+[ ] [Team] Explore the data further to decide how to handle imbalanced classes and missing data.
+[ ] [Team] Set up individual Git branches for data processing work before merging an agreed-upon approach.
+[ ] [Team] Continue with setting up a basic U-Net and the Data Loader part.
+[ ] [Islam] Provide guides on GitHub and Weights & Biases as needed.
+
+== Outline
+=== Data Exploration & Findings
+
+Reviewed Rohan's notebook, which included analysis of DICOM info, mass shapes, margins, and pathology.
+
+Identified significant class imbalances in the dataset that need to be handled.
+
+Discussed the three main classes: malignant, benign, and benign without callback.
+=== Data Preprocessing Strategy
+
+General steps agreed upon: handling missing data, cleaning features, resizing, and normalizing pixels (0 to 1).
+
+Explored using Contrast-Limited Adaptive Histogram Equalization (CLAHE) for enhancing local contrast, but noted its complexity for an initial step.
+
+Agreed to start with a small subset of 20-25 images to validate the data loader and basic model architecture.
+=== Data Augmentation
+
+Discussed techniques like rotation, flipping, and contrast adjustments to increase the dataset size virtually and prevent model overfitting.
+=== Workflow & Next Steps
+
+Confirmed that team members received GitHub invitations and have access to the repository and Google Drive.
+
+Re-emphasized the importance of using separate Git branches for individual work, especially for data processing, to avoid conflicts.
+
+The plan is to meet next week to review progress on the initial data loader and model setup.
+
 = Meeting - June 26
 Transcript 1 (Data Preprocessing): https://otter.ai/u/XRO7nKLahF2jkOh9KHXEtugfSd8?view=summary
 Transcript 2 (Documentation & Tooling): https://otter.ai/u/ccN7U1aR-ts7DHPu5QdkjAPpyAI?view=summary
