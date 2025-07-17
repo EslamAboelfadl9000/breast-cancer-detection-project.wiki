@@ -1,3 +1,44 @@
+= Meeting - July 10
+Transcript 1 (Technical Issues & Preprocessing): https://otter.ai/u/Pou849EqqRLAWd3koaFI4Mvqygc?view=summary
+Transcript 2 (Data Analysis): https://otter.ai/u/0EMGGr6xZMoOuYx39Q-FmQDmHrk?view=summary
+
+== Overview
+The team discussed the detailed analysis of the breast cancer dataset and the immediate next steps for preprocessing. Islam presented an analysis highlighting a significant data imbalance between mass and calcification classifications, suggesting the dataset should be balanced for training. While features like density and assessment scores were evenly distributed, the "subtlety" score was identified as a key challenge.
+
+The discussion then shifted to technical implementation. Verena reported issues with her local Git Bash setup and shared her notebook on preprocessing, leading to a key discussion on the correct order of operations (e.g., resizing, augmentation, then normalization last). Rohan also mentioned facing issues with matching data dimensions to the U-Net model's input requirements. The team agreed on the need to resolve these technical hurdles and to decide on a clear strategy for handling the data imbalance before proceeding.
+
+== Action Items
+[ ] [Team] Decide on the best approach for balancing the dataset (e.g., grouping features, using bias learning).
+[ ] [Team] Determine the appropriate subset of data to use as a baseline for the initial network.
+[ ] [Team] Investigate and confirm the correct order of preprocessing steps, especially the timing of normalization.
+[ ] [Verena] Resolve the Git issue with setting the user email.
+[ ] [Rohan] Confirm the required input image size for the U-Net architecture.
+
+== Outline
+=== Data Analysis & Imbalance
+
+Presented analysis showing the data is imbalanced between mass and calcification types.
+
+Discussed the need to balance the dataset to ensure the model generalizes well.
+
+Noted that features like density, subtlety, and assessment scores are more evenly distributed.
+
+Highlighted the "subtlety" score as a difficult but important feature.
+=== Preprocessing Strategy
+
+Discussed the correct order for preprocessing: resizing, augmentation, and finally normalization.
+
+Emphasized that normalization should be the last step to avoid altering features before augmentation.
+
+Considered using techniques like CLAHE but decided to start with simpler methods.
+=== Technical Challenges & Next Steps
+
+Addressed individual technical issues, including Verena's Git Bash configuration and Rohan's U-Net dimension mismatch.
+
+Agreed to focus on resolving these setup issues to unblock progress.
+
+The immediate plan is to continue with data preprocessing tasks and setting up the basic U-Net model.
+
 = Meeting - July 03
 Transcript 1 (Setup & Data Loading): https://otter.ai/u/Fs41wKeYEn8y3kv6PQptVjHqXPk?view=summary
 Transcript 2 (Preprocessing & Augmentation): https://otter.ai/u/Q1kJInZBHQejgXsaiiQBZ2-AlX0?view=summary
