@@ -1,6 +1,93 @@
 = Meeting Summaries & Transcripts
 This page contains a running log of our weekly team meetings. The most recent meeting is always at the top.
 
+= July 10 - 02:
+Transcript: https://otter.ai/u/0EMGGr6xZMoOuYx39Q-FmQDmHrk?view=summary
+
+== Overview:
+Islam Zidan discussed the analysis of breast cancer data, highlighting imbalances in mass and calcification classifications. He noted that the dataset should be balanced with 1,000 images of each type. Islam observed that density, subtlety, and assessment scores are evenly distributed, with subtlety being particularly challenging. He suggested using a balanced dataset for training models to ensure generalization. Verena and Rohan emphasized the need to decide on the features to use for classification or segmentation. Islam proposed a flat input distribution in assessment and subtlety to ensure fair representation in the model's learning.
+
+== Action Items
+[ ] Decide on the best approach for balancing the dataset, whether by grouping features or using bias learning.
+[ ] Determine the appropriate subset of the data to use as a baseline for a simple network, considering factors like common cases, hard vs. easy cases, etc.
+[ ] Discuss the feasibility of training a model to predict both the benign/malignant classification and the type of abnormality (mass vs. calcification).
+== Outline
+=== Data Imbalance and Classification Methods
+* Islam Zidan explains the imbalance issue in the data, noting that some data sets are skewed towards certain classifications.
+* He describes two methods of classification: mass classification and calcification classification, each with different properties.
+* Islam Zidan discusses the importance of balancing the data set to ensure fair representation of both classification methods.
+* He mentions the need to revisit the data set to ensure balanced distribution of dimensions and abnormality types.
+=== Distribution of Dimensions and Abnormality Types
+* Islam Zidan presents the distribution of dimensions (width and height) for each image, noting the need for scaling.
+* He highlights the difference in the number of calcification and mass types, emphasizing the need for a balanced dataset.
+* Islam Zidan discusses the importance of using models that can handle both mass and calcification classifications separately.
+* He notes the Gaussian distribution of density and the balance in other features like views and assessment scores.
+=== Balancing Data and Image Types
+* Verena asks about the balancing of full mammograph data, noting the difference in image types (right and left).
+* Islam Zidan explains the two types of views (MLO and CC) and the need to balance the data between these views.
+* He discusses the Gaussian distribution of density and the balance in other features like assessment scores and subtlety.
+* Islam Zidan mentions the difficulty of the network in handling higher density images due to increased contrast.
+=== Subtlety and Assessment Scores
+* Islam Zidan explains the concept of subtlety and its impact on model performance.
+* He presents the distribution of data based on subtlety and assessment scores, noting the balance and peaks in certain ranges.
+* Islam Zidan discusses the importance of understanding the subtlety rating for difficult cases.
+* He mentions the need to decide on the range of values to feed the model for better performance.
+=== Confusion Matrix and Data Grouping
+* Islam Zidan presents a confusion matrix to show the correlation between subtlety and assessment scores.
+* He discusses the difficulty of categorizing severe cases and the spread of data in assessment scores.
+* Islam Zidan mentions the need to understand the exact range of values for the model's input.
+* He suggests using curriculum learning to gradually introduce more complicated scenarios to the model.
+=== Balancing Data for Classification and Segmentation
+* Islam Zidan emphasizes the need for a balanced input for both classification and segmentation tasks.
+* He discusses the importance of ensuring the model is not biased towards specific shapes or features.
+* Islam Zidan mentions the need to decide on the best balance for the upcoming task, whether it is classification or segmentation.
+* He suggests using a flat input in assessment and subtlety to ensure fair representation of data.
+=== Challenges in Data Classification
+* Rohan questions the feasibility of training a model to classify based on multiple features simultaneously.
+* Islam Zidan acknowledges the complexity and the need for sufficient data for each feature.
+* He suggests starting with a simple network for classification or segmentation and ensuring balanced input.
+* Islam Zidan emphasizes the importance of flexibility in the final objective of the model based on feasibility and approach.
+=== Final Thoughts and Next Steps
+* Islam Zidan summarizes the need for a balanced dataset for both classification and segmentation tasks.
+* He suggests focusing on the most common cases and gradually introducing more complex scenarios.
+* Islam Zidan mentions the importance of understanding the natural distribution of cases in the dataset.
+* He concludes by emphasizing the need for further discussion and decision-making on the best balance for the upcoming task.
+
+= July 10 -01:
+Transcript: https://otter.ai/u/Pou849EqqRLAWd3koaFI4Mvqygc?view=summary
+
+== Overview
+
+The team discussed various topics, including the weather, exam schedules, and work stress. Verena mentioned issues with Git Bash and pre-processing data, including handling missing values, resizing, augmentation, normalization, and converting to grayscale. Islam Zidan emphasized the importance of normalization as the last step in pre-processing to avoid altering features. Rohan faced issues with data dimensions in U-Net models and mentioned being on sick leave. Islam Zidan also addressed data set balance and evaluation methods, considering how doctors make assessments. The team plans to resolve technical issues and continue with data pre-processing and model training.
+
+== Action Items
+[ ] Investigate the order of pre-processing steps and their impact on model performance.
+[ ] Resolve Git issue with setting email.
+[ ] Confirm the appropriate input size for the U-Net architecture.
+== Outline
+=== Weather and Personal Updates
+* The conversation shifts to exams, with participants discussing their exam schedules and the stress of exams.
+=== Starting the Meeting and Git Bash Issues
+* Verena mentions not committing to the project due to Git Bash issues and resolving a clone issue.
+* Rohan joins the meeting late, and Verena updates the team on her progress with the clone and Git Bash settings.
+* Islam Zidan suggests solving the Git Bash issue together after the meeting.
+* Verena shares her notebook and discusses pre-processing methods, including handling missing values and data cleaning.
+=== Pre-Processing Techniques and Data Handling
+* Verena discusses various pre-processing techniques such as resizing, augmentation, normalization, and converting to grayscale.
+* Islam Zidan and Verena discuss the importance of handling data in the correct order, with normalization being the last step.
+* Rohan and other participants discuss the mathematical implications of pre-processing steps and the importance of data documentation.
+* Islam Zidan suggests asking their mentor for clarification on the order of pre-processing steps.
+=== Data Dimensionality and Pre-Trained Models
+* Verena mentions the U-Net model's input dimensions and the need for matching image sizes with network inputs.
+* Rohan and other participants discuss the challenges of setting up pre-trained models and the importance of matching dimensions.
+* Islam Zidan explains the importance of ensuring the image dimensions match the network input to avoid errors.
+* Rohan shares his experience with errors in setting up models using Pytorch and TensorFlow, and the need for further investigation.
+=== Data Set Issues and Next Steps
+* Islam Zidan discusses issues with the data set, including syncing issues with the cloud and ensuring all necessary files are present.
+* Rohan mentions being on sick leave and not having time to work on pre-processing this week.
+* Islam Zidan shares his progress on evaluating the data set balance and considering how doctors make assessments.
+* The team discusses next steps, including resolving data set issues and continuing with pre-processing tasks.
+
 = July 03 - 02:
 Transcript: https://otter.ai/u/Q1kJInZBHQejgXsaiiQBZ2-AlX0?view=summary
 
