@@ -1,3 +1,51 @@
+= Meeting - July 17
+Transcript 1 (Data Balancing & Resizing): https://otter.ai/u/3ziGnfMzBXw6NDwFvEwe1zD_JZY?view=summary
+Transcript 2 (CSV Files & Augmentation): https://otter.ai/u/xNlX4v-I1ofduMY7hpn294hfR20?view=summary
+
+== Overview
+The team held a detailed discussion on data preparation, focusing on resolving data imbalances and standardizing the input pipeline. Islam presented his analysis, which confirmed a significant imbalance between mass and calcification cases. Arpad suggested potential solutions like upsampling, downsampling, or using focal loss. As a concrete next step, Islam created and shared new CSV files that filter the dataset for a better balance between benign and malignant cases and provide a pre-defined 80/20 training/validation split.
+
+Technical challenges in preprocessing were a major topic. Rohan worked on correcting broken image paths in the original CSVs, Verena encountered issues with data dimensions (requiring an extra dimension for the model), and Krisa faced discrepancies with image sizes after augmentation. The team also debated the order of preprocessing steps and whether to use grayscale or RGB images, with a consensus leaning towards grayscale as it contains all the original information. The immediate plan is to test the basic U-Net model using Islam's new, balanced CSV files.
+
+== Action Items
+[ ] [Team] Review and test the new CSV files created by Islam to ensure they work as expected.
+[ ] [Team] Explore techniques like upsampling, downsampling, or focal loss to address class imbalance in future experiments.
+[ ] [Krisa] Investigate the image size discrepancy issue encountered during augmentation.
+[ ] [Rohan] Finalize research on how to correctly resize mammogram images and their corresponding ROI masks while preserving the mask's location.
+[ ] [Team] Decide on a standardized approach for data augmentation (e.g., on-the-fly during training vs. preprocessing).
+
+== Outline
+=== Data Balancing & Filtering
+
+Discussed the significant data imbalance between mass and calcification classifications.
+
+Explored solutions suggested by Arpad: upsampling, downsampling, and focal loss.
+
+Islam created a filtered dataset subset to balance benign and malignant cases, focusing on assessment scores 2-5.
+
+New CSV files were created to group mass and calcification cases, aiming for a balanced set of 1000 images each.
+=== CSV File Organization
+
+Rohan and Verena corrected and cleaned up the initial CSV files which had incorrect image paths.
+
+Islam created and shared a new set of CSVs with an 80% training, 20% validation split and a stratified approach to ensure balance.
+=== Preprocessing & Augmentation Challenges
+
+Verena reported needing to add an extra array dimension to images to match model input requirements.
+
+Rohan highlighted the difficulty of resizing the full mammogram and its ROI mask proportionally without losing the mask's precise location.
+
+Krisa encountered issues where augmented images displayed smaller than their actual size properties indicated.
+
+Debated whether to perform augmentation on-the-fly during training or as a one-time preprocessing step.
+=== Model Input & Next Steps
+
+Discussed whether to convert grayscale images to RGB. The consensus was that this adds no new information and grayscale is sufficient.
+
+The immediate goal is to get the basic U-Net model running with the newly prepared and balanced data from Islam's CSVs.
+
+The team will share their respective notebooks on GitHub to build upon each other's work.
+
 = Meeting - July 10
 Transcript 1 (Technical Issues & Preprocessing): https://otter.ai/u/Pou849EqqRLAWd3koaFI4Mvqygc?view=summary
 Transcript 2 (Data Analysis): https://otter.ai/u/0EMGGr6xZMoOuYx39Q-FmQDmHrk?view=summary
