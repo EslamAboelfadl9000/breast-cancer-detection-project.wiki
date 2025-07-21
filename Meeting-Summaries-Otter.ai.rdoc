@@ -1,6 +1,90 @@
 = Meeting Summaries & Transcripts
 This page contains a running log of our weekly team meetings. The most recent meeting is always at the top.
 
+= July 17 -02:
+
+Transcript: https://otter.ai/u/xNlX4v-I1ofduMY7hpn294hfR20?view=summary
+
+== Overview
+The team discussed the organization and correction of CSV files for mammogram image data, including the mapping of image paths and the need for correct directory assignments. Islam Zidan shared his CSV files, which include a 80% training, 20% validation split, and a stratified approach to ensure balanced data. Krisa faced issues with image augmentation, noting discrepancies between printed image sizes and displayed sizes. The team debated the use of grayscale vs. RGB images, with Rohan arguing against creating RGB from grayscale for no additional information. They concluded by planning to test the U-Net model with the reprocessed data and considering splitting tasks for next week.
+
+== Action Items
+[ ] Review and test the CSV files created by Islam Zidan to ensure they work as expected.
+[ ] Investigate the issue Krisa encountered with the size of the augmented images and provide guidance on the best approach.
+[ ] Decide on the best approach for data augmentation, whether to perform it during pre-processing or on-the-fly during training.
+[ ] Determine if using grayscale or RGB images would be more beneficial for the deep learning models.
+== Outline
+=== CSV File Corrections and Image Paths
+* Rohan explains that he has corrected the CSV files containing image paths for full mammograms and ROIs, which were initially messed up.
+* Verena adds that the folder names were long and complex, but she has cleaned them up for easier handling.
+* Rohan clarifies that the corrected CSV files need to be assigned the correct directories and image names to load into a dataset for a model.
+* Islam Zidan confirms that the folder structure hasn't changed, but the CSV file mapping is now different.
+=== Mapping Pre-processed and Raw Images
+* Krisa asks if there is a mapping between pre-processed images and raw images in the CSV file.
+* Rohan confirms that he hasn't altered the images themselves but has created a CSV file to help load the corresponding mammogram and ROI images into a dataset.
+* Rohan suggests that creating a dataset for a model might be clearer if the data is set up properly.
+* Islam Zidan shares that he has created CSV files with a predefined split (80% training, 20% validation) and information for the test set, along with a readme file for loading the data.
+=== Data Augmentation and Image Resizing Issues
+* Krisa discusses her attempts at data augmentation, including rotating, flipping, cropping, and resizing images, but faces issues with the image size after cropping.
+* Krisa mentions that the images look smaller when displayed, even though their printed size is correct.
+* Islam Zidan suggests doing pre-processing and augmentation separately to avoid issues with resizing.
+* Rohan asks Krisa to share her screen to see the issue, and Krisa shows the original and augmented images, noting differences in display.
+=== Approaches to Data Augmentation
+* Islam Zidan explains two approaches to data augmentation: one is to do it locally before the model is trained, which is more demanding on RAM but can generate an infinite dataset.
+* The other approach is to do augmentation on the step level, which is less demanding on RAM but still generates new data for each step.
+* Islam Zidan discusses the benefits and drawbacks of each approach, including their impact on overfitting and generalizability.
+* Rohan and Islam Zidan agree that the current approach of doing augmentation between epochs is still useful.
+=== Gray Scale vs. RGB Images
+* Islam Zidan asks if they should use gray scale or RGB images for their model.
+* Rohan questions where Krisa is getting RGB images from, and Islam Zidan explains that some CNN approaches use RGB images to train the network.
+* Rohan argues that creating RGB images from a grayscale image by copying the same dimension into three channels doesn't add new information.
+* Islam Zidan suggests that using RGB might be more relevant for U-Net networks, which create more elaborate feature maps, but Rohan remains skeptical.
+=== Next Steps and Task Assignments
+* Islam Zidan proposes splitting tasks for the next week, with each member focusing on different ideas or approaches.
+* Arpad Dusa suggests using a basic template for the U-Net model and sharing it with the team.
+* Rohan and Krisa agree to share their Python files and notebooks on GitHub for others to use and build upon.
+* The team decides to focus on getting the basic U-Net model to process the reprocessed data, including augmentation if possible, and to meet again next week to discuss progress and next steps.
+
+= July 17 -01:
+
+Transcript: https://otter.ai/u/3ziGnfMzBXw6NDwFvEwe1zD_JZY?view=summary
+== Overview:
+
+The team discussed the analysis of a breast cancer dataset, highlighting a significant data imbalance between mass and calcification classifications. Arpad Dusa suggested solutions like upsampling, downsampling, and focal loss. Islam Zidan filtered the dataset to balance benign and malignant cases, maintaining assessment scores 2, 3, 4, and 5. Verena faced issues with data size, needing to add an extra array dimension. Rohan struggled with resizing mammograph images and their corresponding ROI masks, seeking mathematical clarity on the process. The team agreed to continue research and prepare CSV files for GitHub.
+
+== Action Items
+[ ] Explore upsampling, downsampling, and focal loss techniques to address the class imbalance.
+[ ] Review the subset of the data set with balanced benign and malignant cases for assessment scores 4 and 5.
+[ ] Investigate the impact of resizing the full mammograph image and the corresponding region of interest (ROI) mask, and ensure the mask location is preserved.
+[ ] Upload the simplified CSV files with the correct format to GitHub.
+[ ] Resolve the issue with loading the data into the model due to the different image sizes.
+== Outline
+=== Breast Cancer Data Analysis and Preprocessing Challenges
+* Islam Zidan summarizes the team's discussion on the breast cancer dataset, highlighting the significant data imbalance between mass and calcification classification.
+* Arpad Dusa explains potential solutions for class imbalance, including upsampling, downsampling, and focal loss, which assigns more weight to hard cases.
+* Islam Zidan emphasizes the importance of maintaining the original classification details to avoid introducing bias.
+* Islam Zidan shares a filtered dataset subset to address the subtlety score issue, showing how the assessment score correlates with malignancy.
+=== Data Filtering and Balancing Techniques
+* Islam Zidan discusses the creation of a balanced dataset by combining benign and malignant cases, focusing on assessment scores 4 and 5.
+* The dataset is split into three categories: benign without calcification, benign, and malignant, with a 1% loss of images.
+* Islam Zidan mentions the creation of CSV files to group mass and calcification cases, ensuring a balanced dataset with 1000 images.
+* Arpad Dusa agrees to start with the current dataset, while Islam Zidan notes the minimal loss and the potential for future model development.
+=== Preprocessing Issues and Solutions
+* Verena reports issues with data size, specifically with images having only two dimensions, causing loading errors.
+* Rohan suggests adding an extra array to the data to meet the unit's requirements, ensuring the data is in the correct format.
+* Rohan discusses the challenge of resizing full mammograph images and corresponding regions of interest, ensuring the resizing does not affect the mask location.
+* Islam Zidan advises using nearest neighbor interpolation for resizing to maintain the correlation between the image and the mask.
+=== Model Training and Data Handling
+* Rohan mentions running a unit model with two epochs, noting the long processing time on his laptop.
+* Islam Zidan suggests checking for any discrepancies between the raw image and the ROI mask when resizing.
+* Rohan expresses uncertainty about the resizing process and its impact on the model's accuracy.
+* Arpad Dusa proposes further research to clarify the resizing process and its implications.
+== Meeting Conclusion and Next Steps
+* Rohan plans to upload simplified CSV files to GitHub, ensuring the team has the correct data for further analysis.
+* Islam Zidan suggests reconvening due to time constraints, as the meeting is nearing its end.
+* Verena and Arpad Dusa agree to continue the discussion at a later time.
+* The team acknowledges the need for further research and adjustments to ensure the dataset and model are properly prepared for analysis.
+
 = July 10 - 02:
 Transcript: https://otter.ai/u/0EMGGr6xZMoOuYx39Q-FmQDmHrk?view=summary
 
